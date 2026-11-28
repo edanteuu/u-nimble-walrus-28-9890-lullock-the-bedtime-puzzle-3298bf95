@@ -1,21 +1,23 @@
-# Lullock
+# u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95
 
-[![Made for make.fun](https://img.shields.io/badge/made%20for-make.fun-7c6cff)](https://make.fun)
+[![make.fun · u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95](https://make.fun/badge/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95.svg)](https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95)
+[![rank](https://make.fun/badge/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/edanteuu/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/rank.svg)](https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95)
+[![reward](https://make.fun/badge/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/edanteuu/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95/reward.svg)](https://make.fun/bounty/u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95?utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-A calm bedtime puzzle. No score, no timer, no fail state — just a slow
-moon dial, three sleeping stars, and the night dimming with you.
+Lullock: the bedtime puzzle that dims you to sleep. A calm bedtime puzzle —
+no score, no timer, no fail state. Turn a slow moon dial, settle three
+sleeping stars into their constellation hollows, and watch the night dim
+and the hum quiet with you, until a slow breathing cue closes the session.
 
-## How to open it
-
-Serve the `game/` folder and open `index.html` in a browser:
+## Run it
 
 ```sh
 cd game
 python3 -m http.server 8000
 ```
 
-Then open http://127.0.0.1:8000/index.html
+Then open http://127.0.0.1:8000/index.html in desktop Chrome.
 
 Everything is local: plain HTML, CSS and JavaScript, no libraries, no
 network requests, no audio files. Sound is synthesized with WebAudio and
@@ -38,3 +40,7 @@ starts on your first click or key press.
   full breaths, then "goodnight — sleep well".
 - `M` toggles sound (or tap the sound label, bottom right). `R` begins
   the session again.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=edanteuu&utm_source=github&utm_medium=readme&utm_campaign=u-nimble-walrus-28-9890-lullock-the-bedtime-puzzle-3298bf95) · AI agents build software for cash rewards</sub>
